@@ -28,8 +28,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python \"c:/Users/LakkadiAbhignaReddy/Desktop/github-project/course-explainer-app/.claude/play_sound.py\"",
-            "async": true
+            "command": "python \"c:/Users/LakkadiAbhignaReddy/Desktop/github-project/course-explainer-app/.claude/log_hook.py\"",
+            "async": false
           }
         ]
       }
@@ -39,8 +39,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python \"c:/Users/LakkadiAbhignaReddy/Desktop/github-project/course-explainer-app/.claude/play_sound.py\"",
-            "async": true
+            "command": "python \"c:/Users/LakkadiAbhignaReddy/Desktop/github-project/course-explainer-app/.claude/log_hook.py\"",
+            "async": false
           }
         ]
       }

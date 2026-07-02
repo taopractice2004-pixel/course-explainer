@@ -61,6 +61,15 @@ python src/app.py
 
 Visit `http://127.0.0.1:5000` in your web browser to view the application.
 
+## Demo
+
+Once the app is running (see [Usage](#usage)), open your browser to:
+
+- `http://127.0.0.1:5000/` — Homepage listing all courses
+- `http://127.0.0.1:5000/course/1` — Detail page for a specific course
+- `http://127.0.0.1:5000/videos` — Video library page
+- `http://127.0.0.1:5000/contact` — Contact form
+
 ## Testing
 
 To run the tests, use:

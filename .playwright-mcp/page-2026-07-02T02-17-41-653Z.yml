@@ -1,0 +1,120 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - heading "Course Explainer" [level=1] [ref=e4]
+      - navigation [ref=e5]:
+        - list [ref=e6]:
+          - listitem [ref=e7]:
+            - link "Home" [ref=e8] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e9]:
+            - link "Videos" [ref=e10] [cursor=pointer]:
+              - /url: /videos
+          - listitem [ref=e11]:
+            - link "Course Details" [ref=e12] [cursor=pointer]:
+              - /url: /course/1
+          - listitem [ref=e13]:
+            - link "Contact" [ref=e14] [cursor=pointer]:
+              - /url: /contact
+  - main [ref=e15]:
+    - generic [ref=e17]:
+      - heading "Expand Your Knowledge" [level=1] [ref=e18]
+      - paragraph [ref=e19]: Explore our curated collection of courses designed to help you master new skills and advance your career.
+      - link "Explore Courses" [ref=e20] [cursor=pointer]:
+        - /url: "#courses"
+    - generic [ref=e22]:
+      - heading "Available Courses" [level=2] [ref=e23]
+      - generic [ref=e24]:
+        - textbox "Search by title, instructor, or topic..." [ref=e25]
+        - button "Search" [ref=e26] [cursor=pointer]
+      - generic [ref=e27]:
+        - article [ref=e28]:
+          - generic [ref=e29]:
+            - heading "Introduction to Python" [level=3] [ref=e30]:
+              - link "Introduction to Python" [ref=e31] [cursor=pointer]:
+                - /url: /course/1
+            - img "Rated 4.5 out of 5 stars" [ref=e32]:
+              - generic [ref=e33]: ★★★★★
+              - generic [ref=e34]: (4.5)
+          - generic [ref=e35]:
+            - paragraph [ref=e36]: Learn the basics of Python programming.
+            - generic [ref=e37]:
+              - generic [ref=e38]:
+                - generic [ref=e39]: Instructor
+                - generic [ref=e40]: John Doe
+              - generic [ref=e41]:
+                - generic [ref=e42]: Duration
+                - generic [ref=e43]: 4 weeks
+              - generic [ref=e44]:
+                - generic [ref=e45]: Topics
+                - generic [ref=e46]: "4"
+          - link "View Details" [ref=e48] [cursor=pointer]:
+            - /url: /course/1
+        - article [ref=e49]:
+          - generic [ref=e50]:
+            - heading "Web Development with Flask" [level=3] [ref=e51]:
+              - link "Web Development with Flask" [ref=e52] [cursor=pointer]:
+                - /url: /course/2
+            - img "Rated 4.0 out of 5 stars" [ref=e53]:
+              - generic [ref=e54]: ★★★★☆
+              - generic [ref=e55]: (4.0)
+          - generic [ref=e56]:
+            - paragraph [ref=e57]: Build web applications using Flask.
+            - generic [ref=e58]:
+              - generic [ref=e59]:
+                - generic [ref=e60]: Instructor
+                - generic [ref=e61]: Jane Smith
+              - generic [ref=e62]:
+                - generic [ref=e63]: Duration
+                - generic [ref=e64]: 6 weeks
+              - generic [ref=e65]:
+                - generic [ref=e66]: Topics
+                - generic [ref=e67]: "5"
+          - link "View Details" [ref=e69] [cursor=pointer]:
+            - /url: /course/2
+        - article [ref=e70]:
+          - generic [ref=e71]:
+            - heading "Data Science Fundamentals" [level=3] [ref=e72]:
+              - link "Data Science Fundamentals" [ref=e73] [cursor=pointer]:
+                - /url: /course/3
+            - img "Rated 3.5 out of 5 stars" [ref=e74]:
+              - generic [ref=e75]: ★★★★☆
+              - generic [ref=e76]: (3.5)
+          - generic [ref=e77]:
+            - paragraph [ref=e78]: An introduction to data science concepts and tools.
+            - generic [ref=e79]:
+              - generic [ref=e80]:
+                - generic [ref=e81]: Instructor
+                - generic [ref=e82]: Alice Johnson
+              - generic [ref=e83]:
+                - generic [ref=e84]: Duration
+                - generic [ref=e85]: 8 weeks
+              - generic [ref=e86]:
+                - generic [ref=e87]: Topics
+                - generic [ref=e88]: "4"
+          - link "View Details" [ref=e90] [cursor=pointer]:
+            - /url: /course/3
+        - article [ref=e91]:
+          - generic [ref=e92]:
+            - heading "Go Programming Essentials" [level=3] [ref=e93]:
+              - link "Go Programming Essentials" [ref=e94] [cursor=pointer]:
+                - /url: /course/4
+            - img "Rated 5.0 out of 5 stars" [ref=e95]:
+              - generic [ref=e96]: ★★★★★
+              - generic [ref=e97]: (5.0)
+          - generic [ref=e98]:
+            - paragraph [ref=e99]: Master Go programming language from basics to advanced concepts.
+            - generic [ref=e100]:
+              - generic [ref=e101]:
+                - generic [ref=e102]: Instructor
+                - generic [ref=e103]: Robert Chen
+              - generic [ref=e104]:
+                - generic [ref=e105]: Duration
+                - generic [ref=e106]: 5 weeks
+              - generic [ref=e107]:
+                - generic [ref=e108]: Topics
+                - generic [ref=e109]: "5"
+          - link "View Details" [ref=e111] [cursor=pointer]:
+            - /url: /course/4
+  - contentinfo [ref=e112]:
+    - generic [ref=e113]: © 2023 Course Explainer App

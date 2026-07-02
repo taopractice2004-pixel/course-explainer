@@ -1,0 +1,52 @@
+- generic [active] [ref=f5e1]:
+  - banner [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - heading "Course Explainer" [level=1] [ref=f5e4]
+      - navigation [ref=f5e5]:
+        - list [ref=f5e6]:
+          - listitem [ref=f5e7]:
+            - link "Home" [ref=f5e8] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f5e9]:
+            - link "Videos" [ref=f5e10] [cursor=pointer]:
+              - /url: /videos
+          - listitem [ref=f5e11]:
+            - link "Course Details" [ref=f5e12] [cursor=pointer]:
+              - /url: /course/1
+          - listitem [ref=f5e13]:
+            - link "Contact" [ref=f5e14] [cursor=pointer]:
+              - /url: /contact
+  - main [ref=f5e15]:
+    - generic [ref=f5e17]:
+      - heading "Expand Your Knowledge" [level=1] [ref=f5e18]
+      - paragraph [ref=f5e19]: Explore our curated collection of courses designed to help you master new skills and advance your career.
+      - link "Explore Courses" [ref=f5e20] [cursor=pointer]:
+        - /url: "#courses"
+    - generic [ref=f5e22]:
+      - heading "Available Courses" [level=2] [ref=f5e23]
+      - generic [ref=f5e24]:
+        - textbox "Search by title, instructor, or topic..." [ref=f5e25]: Introduction to Python
+        - button "Search" [ref=f5e26] [cursor=pointer]
+        - link "Clear" [ref=f5e27] [cursor=pointer]:
+          - /url: /
+      - paragraph [ref=f5e28]: 1 result for "Introduction to Python"
+      - article [ref=f5e30]:
+        - heading "Introduction to Python" [level=3] [ref=f5e32]:
+          - link "Introduction to Python" [ref=f5e33] [cursor=pointer]:
+            - /url: /course/1
+        - generic [ref=f5e34]:
+          - paragraph [ref=f5e35]: Learn the basics of Python programming.
+          - generic [ref=f5e36]:
+            - generic [ref=f5e37]:
+              - generic [ref=f5e38]: Instructor
+              - generic [ref=f5e39]: John Doe
+            - generic [ref=f5e40]:
+              - generic [ref=f5e41]: Duration
+              - generic [ref=f5e42]: 4 weeks
+            - generic [ref=f5e43]:
+              - generic [ref=f5e44]: Topics
+              - generic [ref=f5e45]: "4"
+        - link "View Details" [ref=f5e47] [cursor=pointer]:
+          - /url: /course/1
+  - contentinfo [ref=f5e48]:
+    - generic [ref=f5e49]: © 2023 Course Explainer App

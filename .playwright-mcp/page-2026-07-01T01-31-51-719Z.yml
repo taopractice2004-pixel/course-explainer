@@ -1,0 +1,104 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - heading "Course Explainer" [level=1] [ref=e4]
+      - navigation [ref=e5]:
+        - list [ref=e6]:
+          - listitem [ref=e7]:
+            - link "Home" [ref=e8] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e9]:
+            - link "Videos" [ref=e10] [cursor=pointer]:
+              - /url: /videos
+          - listitem [ref=e11]:
+            - link "Course Details" [ref=e12] [cursor=pointer]:
+              - /url: /course/1
+          - listitem [ref=e13]:
+            - link "Contact" [ref=e14] [cursor=pointer]:
+              - /url: /contact
+  - main [ref=e15]:
+    - generic [ref=e17]:
+      - heading "Expand Your Knowledge" [level=1] [ref=e18]
+      - paragraph [ref=e19]: Explore our curated collection of courses designed to help you master new skills and advance your career.
+      - link "Explore Courses" [ref=e20] [cursor=pointer]:
+        - /url: "#courses"
+    - generic [ref=e22]:
+      - heading "Available Courses" [level=2] [ref=e23]
+      - generic [ref=e24]:
+        - textbox "Search by title, instructor, or topic..." [ref=e25]
+        - button "Search" [ref=e26] [cursor=pointer]
+      - generic [ref=e27]:
+        - article [ref=e28]:
+          - heading "Introduction to Python" [level=3] [ref=e30]:
+            - link "Introduction to Python" [ref=e31] [cursor=pointer]:
+              - /url: /course/1
+          - generic [ref=e32]:
+            - paragraph [ref=e33]: Learn the basics of Python programming.
+            - generic [ref=e34]:
+              - generic [ref=e35]:
+                - generic [ref=e36]: Instructor
+                - generic [ref=e37]: John Doe
+              - generic [ref=e38]:
+                - generic [ref=e39]: Duration
+                - generic [ref=e40]: 4 weeks
+              - generic [ref=e41]:
+                - generic [ref=e42]: Topics
+                - generic [ref=e43]: "4"
+          - link "View Details" [ref=e45] [cursor=pointer]:
+            - /url: /course/1
+        - article [ref=e46]:
+          - heading "Web Development with Flask" [level=3] [ref=e48]:
+            - link "Web Development with Flask" [ref=e49] [cursor=pointer]:
+              - /url: /course/2
+          - generic [ref=e50]:
+            - paragraph [ref=e51]: Build web applications using Flask.
+            - generic [ref=e52]:
+              - generic [ref=e53]:
+                - generic [ref=e54]: Instructor
+                - generic [ref=e55]: Jane Smith
+              - generic [ref=e56]:
+                - generic [ref=e57]: Duration
+                - generic [ref=e58]: 6 weeks
+              - generic [ref=e59]:
+                - generic [ref=e60]: Topics
+                - generic [ref=e61]: "5"
+          - link "View Details" [ref=e63] [cursor=pointer]:
+            - /url: /course/2
+        - article [ref=e64]:
+          - heading "Data Science Fundamentals" [level=3] [ref=e66]:
+            - link "Data Science Fundamentals" [ref=e67] [cursor=pointer]:
+              - /url: /course/3
+          - generic [ref=e68]:
+            - paragraph [ref=e69]: An introduction to data science concepts and tools.
+            - generic [ref=e70]:
+              - generic [ref=e71]:
+                - generic [ref=e72]: Instructor
+                - generic [ref=e73]: Alice Johnson
+              - generic [ref=e74]:
+                - generic [ref=e75]: Duration
+                - generic [ref=e76]: 8 weeks
+              - generic [ref=e77]:
+                - generic [ref=e78]: Topics
+                - generic [ref=e79]: "4"
+          - link "View Details" [ref=e81] [cursor=pointer]:
+            - /url: /course/3
+        - article [ref=e82]:
+          - heading "Go Programming Essentials" [level=3] [ref=e84]:
+            - link "Go Programming Essentials" [ref=e85] [cursor=pointer]:
+              - /url: /course/4
+          - generic [ref=e86]:
+            - paragraph [ref=e87]: Master Go programming language from basics to advanced concepts.
+            - generic [ref=e88]:
+              - generic [ref=e89]:
+                - generic [ref=e90]: Instructor
+                - generic [ref=e91]: Robert Chen
+              - generic [ref=e92]:
+                - generic [ref=e93]: Duration
+                - generic [ref=e94]: 5 weeks
+              - generic [ref=e95]:
+                - generic [ref=e96]: Topics
+                - generic [ref=e97]: "5"
+          - link "View Details" [ref=e99] [cursor=pointer]:
+            - /url: /course/4
+  - contentinfo [ref=e100]:
+    - generic [ref=e101]: © 2023 Course Explainer App

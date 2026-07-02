@@ -1,9 +1,24 @@
 from flask import render_template, request
-from models import courses
+from models import courses, videos
 import re
 
 def index():
-    return render_template('index.html', courses=courses)
+    query = request.args.get('q', '').strip()
+    indexed_courses = list(enumerate(courses, start=1))
+
+    if query:
+        q_lower = query.lower()
+        indexed_courses = [
+            (course_id, c) for course_id, c in indexed_courses
+            if q_lower in c.title.lower()
+            or q_lower in c.instructor.lower()
+            or any(q_lower in topic.lower() for topic in c.topics)
+        ]
+
+    return render_template('index.html', courses=indexed_courses, query=query)
+
+def videos_view():
+    return render_template('videos.html', videos=videos)
 
 def course(course_id):
     # Convert course_id to integer and get the course from the list

@@ -8,10 +8,12 @@
 </head>
 <body>
     {% extends 'layout.html' %}
+    {% from '_rating.html' import star_rating %}
 
     {% block content %}
     <div class="course-details">
         <h1>{{ course.title }}</h1>
+        {{ star_rating(course.rating, size='detail') }}
         <p>{{ course.description }}</p>
         <h2>Instructor: {{ course.instructor }}</h2>
         <h3>Duration: {{ course.duration }}</h3>

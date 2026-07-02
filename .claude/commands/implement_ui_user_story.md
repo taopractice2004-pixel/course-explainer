@@ -28,8 +28,8 @@ After design approval:
 
 Phase 3: Visual Verification
 
-Launch the feature-verifier agent using the Task tool:
+Launch the ui-testing-agent agent using the Task tool:
 
-- subagent_type: "feature-verifier"
+- subagent_type: "ui-testing-agent"
 - prompt: Description of what was implemented
 - Review the verification report and screenshots

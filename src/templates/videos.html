@@ -1,0 +1,31 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<section id="videos" class="courses-section">
+    <div class="courses-container">
+        <h2 class="section-title">Video Library</h2>
+        <div class="videos-grid">
+            {% for video in videos %}
+            <article class="video-card">
+                <div class="video-embed-wrapper">
+                    <iframe
+                        src="https://www.youtube.com/embed/{{ video.youtube_id }}"
+                        title="{{ video.title }}"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+                </div>
+                <div class="video-card-body">
+                    <h3 class="video-title">{{ video.title }}</h3>
+                    <p class="video-description">{{ video.description }}</p>
+                    <div class="video-meta">
+                        <span class="meta-label">Duration</span>
+                        <span class="meta-value">{{ video.duration }}</span>
+                    </div>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}

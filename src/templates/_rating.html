@@ -1,0 +1,10 @@
+{% macro star_rating(rating, size='card') %}
+{% set stars = rating_to_stars(rating) %}
+{% if stars %}
+{% set filled, empty = stars %}
+<div class="course-rating course-rating--{{ size }}" role="img" aria-label="Rated {{ rating }} out of 5 stars">
+    <span class="course-rating-stars" aria-hidden="true">{{ '★' * filled }}{{ '☆' * empty }}</span>
+    <span class="course-rating-value" aria-hidden="true">({{ rating }})</span>
+</div>
+{% endif %}
+{% endmacro %}

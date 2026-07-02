@@ -1,4 +1,5 @@
 {% extends 'layout.html' %}
+{% from '_rating.html' import star_rating %}
 
 {% block content %}
 <section class="hero-section">
@@ -12,11 +13,25 @@
 <section id="courses" class="courses-section">
     <div class="courses-container">
         <h2 class="section-title">Available Courses</h2>
+        <form action="{{ url_for('index') }}" method="get" class="course-search-form">
+            <input type="text" name="q" class="course-search-input" placeholder="Search by title, instructor, or topic..." value="{{ query }}">
+            <button type="submit" class="course-search-button">Search</button>
+            {% if query %}
+            <a href="{{ url_for('index') }}" class="course-search-clear">Clear</a>
+            {% endif %}
+        </form>
+        {% if query %}
+        <p class="course-search-results-count">
+            {{ courses|length }} result{{ 's' if courses|length != 1 else '' }} for "{{ query }}"
+        </p>
+        {% endif %}
+        {% if courses %}
         <div class="courses-grid">
-            {% for course in courses %}
+            {% for course_id, course in courses %}
             <article class="course-card">
                 <div class="course-card-header">
-                    <h3 class="course-title"><a href="{{ url_for('course', course_id=loop.index) }}">{{ course.title }}</a></h3>
+                    <h3 class="course-title"><a href="{{ url_for('course', course_id=course_id) }}">{{ course.title }}</a></h3>
+                    {{ star_rating(course.rating) }}
                 </div>
                 <div class="course-card-body">
                     <p class="course-description">{{ course.description }}</p>
@@ -36,11 +51,14 @@
                     </div>
                 </div>
                 <div class="course-card-footer">
-                    <a href="{{ url_for('course', course_id=loop.index) }}" class="course-link">View Details</a>
+                    <a href="{{ url_for('course', course_id=course_id) }}" class="course-link">View Details</a>
                 </div>
             </article>
             {% endfor %}
         </div>
+        {% else %}
+        <p class="course-search-no-results">No courses match "{{ query }}". Try a different search term.</p>
+        {% endif %}
     </div>
 </section>
 {% endblock %}
